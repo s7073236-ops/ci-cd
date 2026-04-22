@@ -95,7 +95,7 @@ jobs:
     # Ce job attend que "build" soit terminé avec succès
     needs: build
 
-    # Environnement de déploiement (visible dans l'onglet Deployments)
+    # Environnement de déploiement (visible dans l'onglet Deployments))
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
